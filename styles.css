@@ -8,3 +8,8 @@
 
 /* Separate employment history from portfolio work. */
 .profile-links{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 20px}.profile-links .button{gap:16px}.section-description{font-size:13px;color:var(--muted);margin:12px 0 0}.experience{margin-bottom:70px}.experience>.project{padding-top:0;border-bottom:0}.experience .section-heading{padding-bottom:30px}.projects .section-heading{border-top:2px solid var(--ink)}@media(max-width:700px){.experience{margin-bottom:44px}.site-header nav{gap:13px}.profile-links .button{font-size:11px;padding:10px 12px;gap:10px}}
+
+/* Concise introduction before career and portfolio. */
+.about{border-top:1px solid var(--line);padding-top:38px;padding-bottom:42px;gap:54px}
+.expertise-list{margin:0}.expertise-list>div{display:grid;grid-template-columns:95px 1fr;gap:18px;margin-bottom:14px}.expertise-list dt{font-size:13px;font-weight:700}.expertise-list dd{margin:0;color:var(--muted);font-size:13px;line-height:1.85}.about .skill-line{margin:20px 0}.about .document-links{gap:24px}
+@media(max-width:700px){.about{gap:20px;padding-top:30px;padding-bottom:32px}.expertise-list>div{grid-template-columns:78px 1fr;gap:12px}.expertise-list dt,.expertise-list dd{font-size:12px}}
